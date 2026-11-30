@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>Пригоди Данила</title><link rel="stylesheet" href="styles.css"></head><body>
+<div id="app">
+ <div id="bar"><button data-a="menu">☰</button><button data-a="task">📜</button><button data-a="hint">💡</button><button data-a="map">🗺️</button><button data-a="craft">⚒️</button><button data-a="notes">🔎<span id="cn">0</span></button><button data-a="snd" id="sb">🔊</button></div>
+ <div id="ln"></div>
+ <div id="stage"><canvas id="cv"></canvas><div id="toast"></div><div id="dlg" hidden></div></div>
+ <div id="inv"></div>
+</div>
+<div id="modal" hidden><div id="mbox"><button id="mx" data-a="close">✖</button><div id="mb"></div></div></div>
+<div id="menu"><canvas id="mc"></canvas><div id="mi"><h1>ПРИГОДИ<br>ДАНИЛА</h1><button data-m="cont" id="mcont">Продовжити</button><button data-m="new">Нова гра</button><button data-m="sv">Зберегти / Завантажити</button><button data-m="snd" id="msnd">Звук: так</button></div></div>
+<script src="game.js"></script></body></html>
