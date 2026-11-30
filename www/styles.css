@@ -1,0 +1,42 @@
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+html,body{margin:0;height:100%;background:#161616;font:bold 16px "Courier New",monospace;overflow:hidden;color:#fff}
+[hidden]{display:none!important}
+#app{position:fixed;inset:0;display:flex;flex-direction:column;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+button{font:inherit;color:#fff;background:#8b8b8b;border:3px solid;border-color:#dcdcdc #373737 #373737 #dcdcdc;text-shadow:2px 2px #3f3f3f;padding:8px 10px;min-height:44px;cursor:pointer}
+button:active{background:#6f6f6f;border-color:#373737 #dcdcdc #dcdcdc #373737}
+button:disabled{opacity:.45}
+#bar{display:flex;gap:4px;padding:4px;background:#3b3b3b;align-items:center}
+#bar button{min-width:44px;padding:4px 8px}
+#ln{flex:1;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.t{display:none}@media(min-width:620px){.t{display:inline}}
+#stage{flex:1;display:flex;align-items:center;justify-content:center;position:relative;min-height:0;background:#000}
+#cv{image-rendering:pixelated;width:min(100%,calc((100vh - 170px)*16/9));height:auto;aspect-ratio:16/9;display:block}
+#toast{position:absolute;top:6px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.8);border:2px solid #ffd83b;padding:6px 12px;opacity:0;pointer-events:none;font-size:14px;text-align:center;max-width:90%}
+#toast.on{animation:tt 2.6s}@keyframes tt{0%{opacity:0}8%,80%{opacity:1}100%{opacity:0}}
+#inv{display:flex;gap:4px;padding:6px;background:#373737;overflow-x:auto;min-height:74px}
+#inv em{color:#bbb;align-self:center;font-size:13px}
+.sl{flex:0 0 60px;height:62px;background:#8b8b8b;border:3px solid;border-color:#373737 #dcdcdc #dcdcdc #373737;position:relative;display:flex;flex-direction:column;align-items:center;padding-top:2px}
+.sl.on{border-color:#ffd83b;background:#a9a06a}
+.sl img{width:32px;height:32px;image-rendering:pixelated}.sl span{font-size:9px;color:#fff;text-shadow:1px 1px #000}
+.sl b{position:absolute;right:3px;top:22px;font-size:13px;text-shadow:1px 1px #000}
+#dlg{position:absolute;left:6px;right:6px;bottom:6px;z-index:5;background:#c6c6c6;color:#222;border:4px solid;border-color:#fff #555 #555 #fff;padding:10px;max-height:60%;overflow:auto;animation:up .2s}
+@keyframes up{from{transform:translateY(30px);opacity:0}}
+#dlg i{display:block;font-style:normal;font-size:15px}#dlg p{font-size:19px;margin:6px 0 8px}#dlg button{display:block;width:100%;margin-top:6px;font-size:17px;min-height:50px}
+#modal{position:fixed;inset:0;z-index:30;background:rgba(0,0,0,.75);display:flex;align-items:center;justify-content:center}
+#mbox{position:relative;width:min(94vw,560px);max-height:90vh;overflow:auto;background:#c6c6c6;color:#222;padding:14px;border:4px solid;border-color:#fff #555 #555 #fff}
+#mx{position:absolute;right:6px;top:6px;min-height:36px;padding:2px 8px}
+#mbox h2,#mbox h3{margin:0 0 8px;padding-right:44px}
+.rc{display:flex;align-items:center;gap:8px;padding:6px;margin:5px 0;background:#b0b0b0;border:2px solid #777}.rc.ok{background:#9be37a}
+.rc img{width:36px;height:36px;image-rendering:pixelated}.rc small{color:#333}
+#map{position:relative;height:250px;background:#7ec8ff;border:3px solid #555;overflow:hidden}
+#map svg{position:absolute;inset:0}
+.nd{position:absolute;transform:translate(-50%,-50%);font-size:12px;padding:4px 6px;min-width:56px;line-height:1.2}.nd.cur{border-color:#ffd83b;background:#b59a2a}
+#menu{position:fixed;inset:0;z-index:10;background:#000}
+#mc{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;image-rendering:pixelated}
+#mi{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:10px;padding:5vh 16px;overflow:auto}
+#mi h1{margin:0 0 4vh;text-align:center;font-size:clamp(34px,10vw,70px);line-height:1;color:#ffd83b;text-shadow:4px 4px #6b4a00,8px 8px rgba(0,0,0,.4);animation:drop 1s cubic-bezier(.3,1.6,.5,1)}
+@keyframes drop{from{transform:translateY(-120%) scale(.6);opacity:0}}
+#mi button{width:min(82vw,380px);font-size:20px;min-height:54px;animation:pop .5s both}
+#mi button:nth-of-type(1){animation-delay:.5s}#mi button:nth-of-type(2){animation-delay:.65s}#mi button:nth-of-type(3){animation-delay:.8s}#mi button:nth-of-type(4){animation-delay:.95s}
+@keyframes pop{from{transform:scale(0);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
